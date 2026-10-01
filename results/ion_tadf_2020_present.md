@@ -2,375 +2,375 @@
 
 Found **101** candidate papers after deduplication and relevance filtering.
 
-## 1. [Naphthyl-Substituted Carbodiphosphoranes: Synthesis, Formation of Copper(I) Complexes, and Thermally Activated Delayed Fluorescence Properties](https://doi.org/10.1021/acs.inorgchem.6c02476)
+## 1. [Closing the Gap: Multiresonant TADF Emitters and TADF Dendrimers in Solution-Processed OLEDs](https://doi.org/10.1021/accountsmr.6c00190)
+
+- Journal: Accounts of Materials Research
+- Date: 2026-09-25
+- DOI: 10.1021/accountsmr.6c00190
+- Sources: Crossref, OpenAlex
+
+## 2. [Naphthyl-Substituted Carbodiphosphoranes: Synthesis, Formation of Copper(I) Complexes, and Thermally Activated Delayed Fluorescence Properties](https://doi.org/10.1021/acs.inorgchem.6c02476)
 
 - Journal: Inorganic Chemistry
 - Date: 2026-09-03
 - DOI: 10.1021/acs.inorgchem.6c02476
 - Sources: OpenAlex
 
-## 2. [4CzIPN Photosensitizes the Cobaloxime‐Catalyzed Light‐Driven Hydrogen Evolution Reaction](https://doi.org/10.1002/cssc.70942)
+## 3. [4CzIPN Photosensitizes the Cobaloxime‐Catalyzed Light‐Driven Hydrogen Evolution Reaction](https://doi.org/10.1002/cssc.70942)
 
 - Journal: ChemSusChem
 - Date: 2026-08-22
 - DOI: 10.1002/cssc.70942
 - Sources: OpenAlex
 
-## 3. [Thermally Activated Delayed Fluorescence-Assisted Near-Infrared Emission from Cationic-Ligand Cuprous Iodide Hybrids for Near-Infrared Imaging](https://doi.org/10.1021/acs.chemmater.6c01799)
+## 4. [Thermally Activated Delayed Fluorescence-Assisted Near-Infrared Emission from Cationic-Ligand Cuprous Iodide Hybrids for Near-Infrared Imaging](https://doi.org/10.1021/acs.chemmater.6c01799)
 
 - Journal: Chemistry of Materials
 - Date: 2026-08-20
 - DOI: 10.1021/acs.chemmater.6c01799
 - Sources: OpenAlex
 
-## 4. [Indolo‐Fused MR‐TADF Materials and their Application in Organelle‐Targeted Bioimaging](https://doi.org/10.1002/adfm.76913)
+## 5. [Indolo‐Fused MR‐TADF Materials and their Application in Organelle‐Targeted Bioimaging](https://doi.org/10.1002/adfm.76913)
 
 - Journal: Advanced Functional Materials
 - Date: 2026-07-14
 - DOI: 10.1002/adfm.76913
 - Sources: Crossref
 
-## 5. [Decoupling X‐Ray Absorption and Emission: Ionic TADF Scintillators With Heavy‐Atom‐Functionalized Organic Anions](https://doi.org/10.1002/ange.3693605)
+## 6. [Decoupling X‐Ray Absorption and Emission: Ionic TADF Scintillators With Heavy‐Atom‐Functionalized Organic Anions](https://doi.org/10.1002/ange.3693605)
 
 - Journal: Angewandte Chemie
 - Date: 2026-06-18
 - DOI: 10.1002/ange.3693605
 - Sources: Crossref, OpenAlex
 
-## 6. [Synergistic Heavy‐Atom and Vibronic‐Coupling Effects for High‐Performance Ionic TADF Emitters: A Theoretical Study](https://doi.org/10.1002/jcc.70445)
+## 7. [Synergistic Heavy‐Atom and Vibronic‐Coupling Effects for High‐Performance Ionic TADF Emitters: A Theoretical Study](https://doi.org/10.1002/jcc.70445)
 
 - Journal: Journal of Computational Chemistry
 - Date: 2026-06-11
 - DOI: 10.1002/jcc.70445
 - Sources: Crossref, OpenAlex
 
-## 7. [Ionic Ag(I) Complexes Exhibiting Very Fast Reverse Intersystem Crossing for X‐Ray Imaging](https://doi.org/10.1002/lpor.71415)
+## 8. [Ionic Ag(I) Complexes Exhibiting Very Fast Reverse Intersystem Crossing for X‐Ray Imaging](https://doi.org/10.1002/lpor.71415)
 
 - Journal: Laser & Photonics Review
 - Date: 2026-06-10
 - DOI: 10.1002/lpor.71415
 - Sources: OpenAlex
 
-## 8. [Recent Advances in Thermally Activated Delayed Fluorescence Scintillators for X‐Ray Imaging](https://doi.org/10.1002/adfm.76107)
+## 9. [Recent Advances in Thermally Activated Delayed Fluorescence Scintillators for X‐Ray Imaging](https://doi.org/10.1002/adfm.76107)
 
 - Journal: Advanced Functional Materials
 - Date: 2026-06-01
 - DOI: 10.1002/adfm.76107
 - Sources: OpenAlex
 
-## 9. [Photoluminescence Properties of Silver(I) Complexes: From Extremely Long-Lived Phosphorescence to Ultrashort-Lived TADF](https://doi.org/10.1021/acs.inorgchem.6c00401)
+## 10. [Photoluminescence Properties of Silver(I) Complexes: From Extremely Long-Lived Phosphorescence to Ultrashort-Lived TADF](https://doi.org/10.1021/acs.inorgchem.6c00401)
 
 - Journal: Inorganic Chemistry
 - Date: 2026-05-18
 - DOI: 10.1021/acs.inorgchem.6c00401
 - Sources: Crossref, OpenAlex
 
-## 10. [Searching for Suitable [Cu(N^N){(PPh 2 ) 2 C 2 B 9 H 10 }] Thermally Activated Delayed Fluorescent Dopants: Optimization of the Quantum Yield through the 2-(4-Thiazolyl)benzimidazole Diimine Functionalization](https://doi.org/10.1021/acs.inorgchem.5c05030)
+## 11. [Searching for Suitable [Cu(N^N){(PPh 2 ) 2 C 2 B 9 H 10 }] Thermally Activated Delayed Fluorescent Dopants: Optimization of the Quantum Yield through the 2-(4-Thiazolyl)benzimidazole Diimine Functionalization](https://doi.org/10.1021/acs.inorgchem.5c05030)
 
 - Journal: Inorganic Chemistry
 - Date: 2026-05-12
 - DOI: 10.1021/acs.inorgchem.5c05030
 - Sources: OpenAlex
 
-## 11. [Naphthyl substituted Carbodiphosphoranes: Synthesis, Reactivity towards CuCl and Thermally Activated Delayed Fluorescence Properties](https://doi.org/10.26434/chemrxiv-2025-wppz0/v3)
+## 12. [Naphthyl substituted Carbodiphosphoranes: Synthesis, Reactivity towards CuCl and Thermally Activated Delayed Fluorescence Properties](https://doi.org/10.26434/chemrxiv-2025-wppz0/v3)
 
 - Journal: ChemRxiv
 - Date: 2026-05-06
 - DOI: 10.26434/chemrxiv-2025-wppz0/v3
 - Sources: OpenAlex
 
-## 12. [Mesoionic Carbene-Metal Amide TADF Emitters: An Approach Towards Near-Unity Quantum Yield and Enhanced Non-Linear Optical (NLO) Properties](https://doi.org/10.26434/chemrxiv.15002593/v1)
+## 13. [Mesoionic Carbene-Metal Amide TADF Emitters: An Approach Towards Near-Unity Quantum Yield and Enhanced Non-Linear Optical (NLO) Properties](https://doi.org/10.26434/chemrxiv.15002593/v1)
 
 - Journal: 
 - Date: 2026-04-30
 - DOI: 10.26434/chemrxiv.15002593/v1
 - Sources: Crossref
 
-## 13. [Degradation of Blue MR‐TADF OLEDs: Host‐dependent Effects of mCBP and MADN Revealed by Fragmentation Profiling](https://doi.org/10.1002/adom.202503852)
+## 14. [Degradation of Blue MR‐TADF OLEDs: Host‐dependent Effects of mCBP and MADN Revealed by Fragmentation Profiling](https://doi.org/10.1002/adom.202503852)
 
 - Journal: Advanced Optical Materials
 - Date: 2026-04-16
 - DOI: 10.1002/adom.202503852
 - Sources: Crossref, OpenAlex
 
-## 14. [Organophosphides: A New Class of Luminophore Ligands for Copper(I) Carbene Based TADF Emitters and Photocatalysts](https://doi.org/10.1002/anie.202518530)
+## 15. [Organophosphides: A New Class of Luminophore Ligands for Copper(I) Carbene Based TADF Emitters and Photocatalysts](https://doi.org/10.1002/anie.202518530)
 
 - Journal: Angewandte Chemie International Edition
 - Date: 2026-02-25
 - DOI: 10.1002/anie.202518530
 - Sources: Crossref, OpenAlex
 
-## 15. [Stabilization of TADF emitters by suppressing charge-induced C--N bond cleavage](https://doi.org/10.71267/mencom.8036)
+## 16. [Stabilization of TADF emitters by suppressing charge-induced C--N bond cleavage](https://doi.org/10.71267/mencom.8036)
 
 - Journal: Mendeleev Communications
 - Date: 2026-01-01
 - DOI: 10.71267/mencom.8036
 - Sources: Crossref, OpenAlex
 
-## 16. [Enhanced broadband yellow emission from charge-transfer states in a TADF organic ionic pair](https://doi.org/10.1039/d6ra03059a)
+## 17. [Enhanced broadband yellow emission from charge-transfer states in a TADF organic ionic pair](https://doi.org/10.1039/d6ra03059a)
 
 - Journal: RSC Advances
 - Date: 2026-01-01
 - DOI: 10.1039/d6ra03059a
 - Sources: Crossref, OpenAlex
 
-## 17. [Balancing charge transport and C–N bond strength in stability-oriented host design for blue TADF-OLEDs](https://doi.org/10.1039/d5tc04350f)
+## 18. [Balancing charge transport and C–N bond strength in stability-oriented host design for blue TADF-OLEDs](https://doi.org/10.1039/d5tc04350f)
 
 - Journal: Journal of Materials Chemistry C
 - Date: 2026-01-01
 - DOI: 10.1039/d5tc04350f
 - Sources: Crossref, OpenAlex
 
-## 18. [TADF‐Emitting Dendrimers for Scalable Bar‐Coating Fabrication of Light‐Emitting Electrochemical Cells](https://doi.org/10.1002/admt.202502395)
+## 19. [TADF‐Emitting Dendrimers for Scalable Bar‐Coating Fabrication of Light‐Emitting Electrochemical Cells](https://doi.org/10.1002/admt.202502395)
 
 - Journal: Advanced Materials Technologies
 - Date: 2025-12-21
 - DOI: 10.1002/admt.202502395
 - Sources: Crossref, OpenAlex
 
-## 19. [Highly Efficient Circularly Polarized Electroluminescence Based on a Thermally Activated Delayed Fluorescence Mechanism](https://doi.org/10.1021/acs.accounts.5c00703)
+## 20. [Highly Efficient Circularly Polarized Electroluminescence Based on a Thermally Activated Delayed Fluorescence Mechanism](https://doi.org/10.1021/acs.accounts.5c00703)
 
 - Journal: Accounts of Chemical Research
 - Date: 2025-12-16
 - DOI: 10.1021/acs.accounts.5c00703
 - Sources: OpenAlex
 
-## 20. [Anionically Stabilized B‐N Emitting Frameworks via Asymmetric N‐fusion: A Route to Long‐Lived Blue Multi‐Resonance Emitters](https://doi.org/10.1002/adom.202503563)
+## 21. [Anionically Stabilized B‐N Emitting Frameworks via Asymmetric N‐fusion: A Route to Long‐Lived Blue Multi‐Resonance Emitters](https://doi.org/10.1002/adom.202503563)
 
 - Journal: Advanced Optical Materials
 - Date: 2025-11-28
 - DOI: 10.1002/adom.202503563
 - Sources: OpenAlex
 
-## 21. [Positional Isomerism and Chlorine-Driven Crystal Packing Effects in Acridinium-Based Organic Ionic Pairs for TADF](https://doi.org/10.1021/acsaom.5c00354)
+## 22. [Positional Isomerism and Chlorine-Driven Crystal Packing Effects in Acridinium-Based Organic Ionic Pairs for TADF](https://doi.org/10.1021/acsaom.5c00354)
 
 - Journal: ACS Applied Optical Materials
 - Date: 2025-10-22
 - DOI: 10.1021/acsaom.5c00354
 - Sources: Crossref, OpenAlex
 
-## 22. [Investigation of TADF LEEC Based on Tert-Butylcarbazole Derivative as D-A-Ph-D’ Emitter](https://doi.org/10.46254/wc02.20250149)
+## 23. [Investigation of TADF LEEC Based on Tert-Butylcarbazole Derivative as D-A-Ph-D’ Emitter](https://doi.org/10.46254/wc02.20250149)
 
 - Journal: Proceedings of the International Conference on Industrial Engineering and Operations Management
 - Date: 2025-10-14
 - DOI: 10.46254/wc02.20250149
 - Sources: Crossref, OpenAlex
 
-## 23. [D–A–D’ TADF emitters for LEEC fabrication: Meta vs ortho-linking controls color and efficiency](https://doi.org/10.1016/j.rineng.2025.107598)
+## 24. [D–A–D’ TADF emitters for LEEC fabrication: Meta vs ortho-linking controls color and efficiency](https://doi.org/10.1016/j.rineng.2025.107598)
 
 - Journal: Results in Engineering
 - Date: 2025-10-07
 - DOI: 10.1016/j.rineng.2025.107598
 - Sources: Crossref, OpenAlex
 
-## 24. [Frontispiece: Abnormal Anti‐Kasha Emission and TADF in Anionic Cycloarylenes](https://doi.org/10.1002/anie.202584101)
+## 25. [Frontispiece: Abnormal Anti‐Kasha Emission and TADF in Anionic Cycloarylenes](https://doi.org/10.1002/anie.202584101)
 
 - Journal: Angewandte Chemie International Edition
 - Date: 2025-10-06
 - DOI: 10.1002/anie.202584101
 - Sources: Crossref, OpenAlex
 
-## 25. [Abnormal Anti‐Kasha Emission and TADF in Anionic Cycloarylenes](https://doi.org/10.1002/anie.202512344)
+## 26. [Abnormal Anti‐Kasha Emission and TADF in Anionic Cycloarylenes](https://doi.org/10.1002/anie.202512344)
 
 - Journal: Angewandte Chemie International Edition
 - Date: 2025-07-31
 - DOI: 10.1002/anie.202512344
 - Sources: Crossref, OpenAlex
 
-## 26. [Physical and Chemical Properties of Organic Semiconductors in Solutions and Thin Films](https://doi.org/10.1002/9781119694144.ch05)
+## 27. [Physical and Chemical Properties of Organic Semiconductors in Solutions and Thin Films](https://doi.org/10.1002/9781119694144.ch05)
 
 - Journal: 
 - Date: 2025-06-28
 - DOI: 10.1002/9781119694144.ch05
 - Sources: OpenAlex
 
-## 27. [Carbocation‐Based Multiresonance Thermally Activated Delayed Fluorescent Emitters with Efficient Narrowband Electroluminescence](https://doi.org/10.1002/anie.202510511)
+## 28. [Carbocation‐Based Multiresonance Thermally Activated Delayed Fluorescent Emitters with Efficient Narrowband Electroluminescence](https://doi.org/10.1002/anie.202510511)
 
 - Journal: Angewandte Chemie International Edition
 - Date: 2025-06-17
 - DOI: 10.1002/anie.202510511
 - Sources: OpenAlex
 
-## 28. [Photoactive Neutral Three-Coordinate Cu(I) Complexes of Anionic N-Heterocyclic Carbenes](https://doi.org/10.1021/jacsau.5c00357)
+## 29. [Photoactive Neutral Three-Coordinate Cu(I) Complexes of Anionic N-Heterocyclic Carbenes](https://doi.org/10.1021/jacsau.5c00357)
 
 - Journal: JACS Au
 - Date: 2025-06-09
 - DOI: 10.1021/jacsau.5c00357
 - Sources: OpenAlex
 
-## 29. [Overview on the Thermally Activated Delayed Fluorescence and Mechanochromic Materials: Bridging Efficiency and Versatility in LECs and OLEDs](https://doi.org/10.3390/ma18122714)
+## 30. [Overview on the Thermally Activated Delayed Fluorescence and Mechanochromic Materials: Bridging Efficiency and Versatility in LECs and OLEDs](https://doi.org/10.3390/ma18122714)
 
 - Journal: Materials
 - Date: 2025-06-09
 - DOI: 10.3390/ma18122714
 - Sources: OpenAlex
 
-## 30. [Selection of compatible blended cohost towards boosting performance of TADF-polymer light-emitting electrochemical cells](https://doi.org/10.1016/j.orgel.2025.107252)
+## 31. [Selection of compatible blended cohost towards boosting performance of TADF-polymer light-emitting electrochemical cells](https://doi.org/10.1016/j.orgel.2025.107252)
 
 - Journal: Organic Electronics
 - Date: 2025-04-10
 - DOI: 10.1016/j.orgel.2025.107252
 - Sources: Crossref, OpenAlex
 
-## 31. [Organic Ionic Host–Guest Phosphor with Dual-Confined Nonradiation for Constructing Ultrahigh-Temperature X-ray Scintillator](https://doi.org/10.1021/jacs.4c16935)
+## 32. [Organic Ionic Host–Guest Phosphor with Dual-Confined Nonradiation for Constructing Ultrahigh-Temperature X-ray Scintillator](https://doi.org/10.1021/jacs.4c16935)
 
 - Journal: Journal of the American Chemical Society
 - Date: 2025-03-20
 - DOI: 10.1021/jacs.4c16935
 - Sources: OpenAlex
 
-## 32. [Light-emitting electrochemical cells based on mechanochromic, thermally activated delayed fluorescence fish-shaped structures consisting of carbazole derivatives as emitters in the active layer](https://doi.org/10.1016/j.orgel.2025.107214)
+## 33. [Light-emitting electrochemical cells based on mechanochromic, thermally activated delayed fluorescence fish-shaped structures consisting of carbazole derivatives as emitters in the active layer](https://doi.org/10.1016/j.orgel.2025.107214)
 
 - Journal: Organic Electronics
 - Date: 2025-02-16
 - DOI: 10.1016/j.orgel.2025.107214
 - Sources: OpenAlex
 
-## 33. [Axially Chiral TADF Imidazolium Salts for Circularly Polarized Light‐Emitting Electrochemical Cells](https://doi.org/10.1002/anie.202425094)
+## 34. [Axially Chiral TADF Imidazolium Salts for Circularly Polarized Light‐Emitting Electrochemical Cells](https://doi.org/10.1002/anie.202425094)
 
 - Journal: Angewandte Chemie International Edition
 - Date: 2025-01-27
 - DOI: 10.1002/anie.202425094
 - Sources: Crossref, OpenAlex
 
-## 34. [White light-emitting electrochemical cells based on metal-free TADF emitters](https://doi.org/10.1038/s41467-025-55954-3)
+## 35. [White light-emitting electrochemical cells based on metal-free TADF emitters](https://doi.org/10.1038/s41467-025-55954-3)
 
 - Journal: Nature Communications
 - Date: 2025-01-14
 - DOI: 10.1038/s41467-025-55954-3
 - Sources: Crossref, OpenAlex
 
-## 35. [The degradation mechanism of multi-resonance thermally activated delayed fluorescence materials](https://doi.org/10.1038/s41467-024-55620-0)
+## 36. [The degradation mechanism of multi-resonance thermally activated delayed fluorescence materials](https://doi.org/10.1038/s41467-024-55620-0)
 
 - Journal: Nature Communications
 - Date: 2025-01-04
 - DOI: 10.1038/s41467-024-55620-0
 - Sources: OpenAlex
 
-## 36. [Thermally activated delayed fluorescence materials: innovative design and advanced application in biomedicine, catalysis and electronics](https://doi.org/10.1039/d5ra00157a)
+## 37. [Thermally activated delayed fluorescence materials: innovative design and advanced application in biomedicine, catalysis and electronics](https://doi.org/10.1039/d5ra00157a)
 
 - Journal: RSC Advances
 - Date: 2025-01-01
 - DOI: 10.1039/d5ra00157a
 - Sources: OpenAlex
 
-## 37. [Correction: Achieving 9% EQE in light-emitting electrochemical cells via a TADF-sensitized fluorescence strategy](https://doi.org/10.1039/d5cp90050f)
+## 38. [Correction: Achieving 9% EQE in light-emitting electrochemical cells via a TADF-sensitized fluorescence strategy](https://doi.org/10.1039/d5cp90050f)
 
 - Journal: Physical Chemistry Chemical Physics
 - Date: 2025-01-01
 - DOI: 10.1039/d5cp90050f
 - Sources: Crossref, OpenAlex
 
-## 38. [Anion–π interaction guided switchable TADF and low-temperature phosphorescence in phosphonium salts for multiplexed anti-counterfeiting](https://doi.org/10.1039/d5sc00522a)
+## 39. [Anion–π interaction guided switchable TADF and low-temperature phosphorescence in phosphonium salts for multiplexed anti-counterfeiting](https://doi.org/10.1039/d5sc00522a)
 
 - Journal: Chemical Science
 - Date: 2025-01-01
 - DOI: 10.1039/d5sc00522a
 - Sources: Crossref, OpenAlex
 
-## 39. [A Brief Overview of Thermally Activated Delayed Fluorescence (TADF) Light Emitting Electrochemical Cells (LEECs)](https://doi.org/10.15407/msse2025.01.006)
+## 40. [A Brief Overview of Thermally Activated Delayed Fluorescence (TADF) Light Emitting Electrochemical Cells (LEECs)](https://doi.org/10.15407/msse2025.01.006)
 
 - Journal: Materials Science and Surface Engineering
 - Date: 2025-01-01
 - DOI: 10.15407/msse2025.01.006
 - Sources: Crossref
 
-## 40. [Metal complex-based TADF: design, characterization, and lighting devices](https://doi.org/10.1039/d3cs01102j)
+## 41. [Metal complex-based TADF: design, characterization, and lighting devices](https://doi.org/10.1039/d3cs01102j)
 
 - Journal: Chemical Society Reviews
 - Date: 2024-11-20
 - DOI: 10.1039/d3cs01102j
 - Sources: Crossref, OpenAlex
 
-## 41. [Electrochemical self-doping in intrinsically ionic, thermally activated delayed fluorescence materials enables high-performance light-emitting electrochemical cells](https://doi.org/10.1016/j.cej.2024.157429)
+## 42. [Electrochemical self-doping in intrinsically ionic, thermally activated delayed fluorescence materials enables high-performance light-emitting electrochemical cells](https://doi.org/10.1016/j.cej.2024.157429)
 
 - Journal: Chemical Engineering Journal
 - Date: 2024-11-01
 - DOI: 10.1016/j.cej.2024.157429
 - Sources: OpenAlex
 
-## 42. [Two-Coordinate Coinage Metal Complexes Featuring Imidazolium Carbenes: Realization of Efficient Blue Thermally Activated Delayed Fluorescence (TADF) for Organic-Light-Emitting Diodes (OLEDs)](https://doi.org/10.1021/acs.chemmater.4c02517)
+## 43. [Two-Coordinate Coinage Metal Complexes Featuring Imidazolium Carbenes: Realization of Efficient Blue Thermally Activated Delayed Fluorescence (TADF) for Organic-Light-Emitting Diodes (OLEDs)](https://doi.org/10.1021/acs.chemmater.4c02517)
 
 - Journal: Chemistry of Materials
 - Date: 2024-10-28
 - DOI: 10.1021/acs.chemmater.4c02517
 - Sources: Crossref, OpenAlex
 
-## 43. [Formation and tribological investigation of the flexible substrates of thermally activated delayed fluorescent light-emitting electrochemical cells](https://openalex.org/W7141774194)
+## 44. [Formation and tribological investigation of the flexible substrates of thermally activated delayed fluorescent light-emitting electrochemical cells](https://openalex.org/W7141774194)
 
 - Journal: Vytautas Magnus University
 - Date: 2024-07-10
 - DOI: 
 - Sources: OpenAlex
 
-## 44. [Phosphonium Iodide Featuring Blue Thermally Activated Delayed Fluorescence for Highly Efficient X‐Ray Scintillator](https://doi.org/10.1002/anie.202410514)
+## 45. [Phosphonium Iodide Featuring Blue Thermally Activated Delayed Fluorescence for Highly Efficient X‐Ray Scintillator](https://doi.org/10.1002/anie.202410514)
 
 - Journal: Angewandte Chemie International Edition
 - Date: 2024-07-05
 - DOI: 10.1002/anie.202410514
 - Sources: Crossref, OpenAlex
 
-## 45. [Full-Color-Tunable and pH-Responsive Ultralong Afterglow Based on a Single Polymeric Phosphor with Triple-Mode Delayed Emission](https://doi.org/10.1021/acs.macromol.4c00671)
+## 46. [Full-Color-Tunable and pH-Responsive Ultralong Afterglow Based on a Single Polymeric Phosphor with Triple-Mode Delayed Emission](https://doi.org/10.1021/acs.macromol.4c00671)
 
 - Journal: Macromolecules
 - Date: 2024-05-10
 - DOI: 10.1021/acs.macromol.4c00671
 - Sources: OpenAlex
 
-## 46. [Highly efficient organic light‐emitting diodes and light‐emitting electrochemical cells employing multiresonant thermally activated delayed fluorescent emitters with bulky donor or acceptor peripheral groups](https://doi.org/10.1002/agt2.571)
+## 47. [Highly efficient organic light‐emitting diodes and light‐emitting electrochemical cells employing multiresonant thermally activated delayed fluorescent emitters with bulky donor or acceptor peripheral groups](https://doi.org/10.1002/agt2.571)
 
 - Journal: Aggregate
 - Date: 2024-05-03
 - DOI: 10.1002/agt2.571
 - Sources: OpenAlex
 
-## 47. [High‐Performance Narrowband Light‐Emitting Electrochemical Cells Enabled by Intrinsically Ionic Multi‐Resonance Thermally Activated Delayed Fluorescence Emitters](https://doi.org/10.1002/adom.202400467)
+## 48. [High‐Performance Narrowband Light‐Emitting Electrochemical Cells Enabled by Intrinsically Ionic Multi‐Resonance Thermally Activated Delayed Fluorescence Emitters](https://doi.org/10.1002/adom.202400467)
 
 - Journal: Advanced Optical Materials
 - Date: 2024-03-27
 - DOI: 10.1002/adom.202400467
 - Sources: OpenAlex
 
-## 48. [Monoanionic Phosphorus‐Supported Air Stable Cu(I) 8 , Ag(I) 7 , and Ag(I) 5 Nanoclusters Exhibiting TADF: A Novel Photocatalyst for Stereoselective Carbene Transfer Reactions (Advanced Optical Materials 9/2024)](https://doi.org/10.1002/adom.202470030)
+## 49. [Monoanionic Phosphorus‐Supported Air Stable Cu(I) 8 , Ag(I) 7 , and Ag(I) 5 Nanoclusters Exhibiting TADF: A Novel Photocatalyst for Stereoselective Carbene Transfer Reactions (Advanced Optical Materials 9/2024)](https://doi.org/10.1002/adom.202470030)
 
 - Journal: Advanced Optical Materials
 - Date: 2024-03-22
 - DOI: 10.1002/adom.202470030
 - Sources: Crossref
 
-## 49. [Highly efficient organic light-emitting diodes and light-emitting electrochemical cells employing multi-resonant thermally activated delayed fluorescent emitters with bulky donor or acceptor peripheral groups](https://doi.org/10.26434/chemrxiv-2024-rxt1x)
+## 50. [Highly efficient organic light-emitting diodes and light-emitting electrochemical cells employing multi-resonant thermally activated delayed fluorescent emitters with bulky donor or acceptor peripheral groups](https://doi.org/10.26434/chemrxiv-2024-rxt1x)
 
 - Journal: ChemRxiv
 - Date: 2024-03-06
 - DOI: 10.26434/chemrxiv-2024-rxt1x
 - Sources: OpenAlex
 
-## 50. [Anionic Hydrogen‐Bonded Frameworks Showing Tautomerism and Colorful Luminescence for the Ultrasensitive Detection of Acetone](https://doi.org/10.1002/anie.202400742)
+## 51. [Anionic Hydrogen‐Bonded Frameworks Showing Tautomerism and Colorful Luminescence for the Ultrasensitive Detection of Acetone](https://doi.org/10.1002/anie.202400742)
 
 - Journal: Angewandte Chemie International Edition
 - Date: 2024-02-07
 - DOI: 10.1002/anie.202400742
 - Sources: OpenAlex
 
-## 51. [Highly efficient ionic thermally activated delayed fluorescence emitters with short exciton lifetimes towards High-Performance Solution-Processed OLEDs](https://doi.org/10.1016/j.cej.2024.148865)
+## 52. [Highly efficient ionic thermally activated delayed fluorescence emitters with short exciton lifetimes towards High-Performance Solution-Processed OLEDs](https://doi.org/10.1016/j.cej.2024.148865)
 
 - Journal: Chemical Engineering Journal
 - Date: 2024-01-21
 - DOI: 10.1016/j.cej.2024.148865
 - Sources: OpenAlex
 
-## 52. [Investigation of mechanochromic and tribological properties of a novel thermally activated delayed fluorescence carbazole derivative for lightemitting electrochemical cell application](https://doi.org/10.15544/balttrib.2024.12)
+## 53. [Investigation of mechanochromic and tribological properties of a novel thermally activated delayed fluorescence carbazole derivative for lightemitting electrochemical cell application](https://doi.org/10.15544/balttrib.2024.12)
 
 - Journal: BALTTRIB
 - Date: 2024-01-01
 - DOI: 10.15544/balttrib.2024.12
-- Sources: OpenAlex
-
-## 53. [Achieving High-efficiency, High-color-purity Light-emitting Electrochemical Cells through TADF-sensitized Fluorescence Strategy](https://doi.org/10.37188/cjl.20240012)
-
-- Journal: Chinese Journal of Luminescence
-- Date: 2024-01-01
-- DOI: 10.37188/cjl.20240012
 - Sources: OpenAlex
 
 ## 54. [Achieving 9% EQE in light-emitting electrochemical cells via a TADF-sensitized fluorescence strategy](https://doi.org/10.1039/d4cp02801e)
